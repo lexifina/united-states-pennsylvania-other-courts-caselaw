@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Pennsylvania
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Pennsylvania, United States, which global-law reads at `united-states/pennsylvania-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Pennsylvania, United States, which global-law reads at `united-states/pennsylvania/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Pennsylvania in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 37,281 decisions from 1778-09-01 to the end of the source (Pa. D. & C., Pa. D. & C.2d, Pa. D. & C.3d, Pa. D. & C.4th, Pa. D. & C.5th, Pa., Miles, Foster, Pears., U.S., Add., Dall. and 15 more).
